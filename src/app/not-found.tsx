@@ -10,7 +10,6 @@ export default function NotFound() {
         href="/"
         className="hero-cta inline-flex items-center gap-[0.55em] text-xl font-semibold tracking-[-0.05em]"
       >
-        <span aria-hidden className="hero-cta-arrow h-[1.1em] w-[1.1em] bg-current" />
         <span className="hero-cta-label">Back home</span>
       </Link>
     </main>

@@ -40,8 +40,26 @@ export const llmsTxt = `# ${site.name}
 
 > ${site.description}
 
-- Website: ${site.url}
-- GitHub: ${site.links.github}
-- X: ${site.links.x}
-- Discord: ${site.links.discord}
+Tagline: "Your edge is time."
+
+## What it does today
+
+- Replays every Stellar ledger since Soroban launched (February 2024) from the public Stellar data lake
+- Downloads ledger ranges in parallel and delivers them in ledger order
+- Resumes from a checkpoint after a crash or restart
+- Follows new ledgers live as they close
+- Written in Rust, licensed MIT OR Apache-2.0
+
+## In development
+
+- Full event and transaction history served over the standard Stellar RPC methods (getEvents, getTransactions), past the roughly 7-day window a stock RPC node keeps
+- Hosted endpoint with a free tier, usage-based paid plans, and enterprise deployments
+
+## Links
+
+- [Website](${site.url})
+- [Pitch](${site.url}/pitch): the problem, what we are building, and how it stays sustainable
+- [Stellar engine source](https://github.com/SolixDB/stellar-engine)
+- [GitHub organization](${site.links.github})
+- [X](${site.links.x})
 `;

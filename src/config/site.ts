@@ -1,14 +1,14 @@
 export const site = {
   name: "SolixDB",
   url: "https://solixdb.com",
-  title: "SolixDB - The open data layer",
+  title: "SolixDB - Your edge is time",
   description:
-    "Open-source Rust data layer for blockchains, now on Stellar. Full history from genesis through standard RPC, plus live streams.",
+    "Open-source Rust data layer for blockchains, now on Stellar. Every ledger since Soroban launched, replayed in order and followed live.",
   keywords: [
     "SolixDB",
     "Stellar indexer",
     "Stellar RPC",
-    "archive RPC",
+    "Stellar ledger history",
     "blockchain data",
     "Soroban events",
     "Rust indexer",
@@ -17,6 +17,5 @@ export const site = {
   links: {
     github: "https://github.com/solixdb",
     x: "https://x.com/solixdb",
-    discord: "https://discord.gg/DRX4aMYK",
   },
 };

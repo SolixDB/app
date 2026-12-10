@@ -46,7 +46,6 @@ export function Navigation() {
           rel="noopener noreferrer"
           className="hero-cta inline-flex items-center gap-[0.55em] text-[18px]"
         >
-          <span aria-hidden className="hero-cta-arrow h-[1.1em] w-[1.1em] bg-current" />
           <span className="hero-cta-label">
             <span className="hidden sm:inline">View on </span>GitHub
           </span>

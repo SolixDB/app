@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { site } from "@/config/site";
 
 const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];
 const CELL = 4;
@@ -130,9 +129,7 @@ export function HeroCta() {
 
   return (
     <Link
-      href={site.links.github}
-      target="_blank"
-      rel="noopener noreferrer"
+      href="/pitch"
       onMouseEnter={() => setActive(true)}
       onMouseLeave={() => setActive(false)}
       onFocus={() => setActive(true)}
@@ -141,8 +138,7 @@ export function HeroCta() {
     >
       <DitherBackground active={active} />
       <span className="flex origin-left items-center gap-[0.55em] text-xl font-semibold leading-none tracking-[-0.05em] transition-transform duration-400 ease-in-out group-hover:scale-150 group-focus-visible:scale-150 sm:text-[28px]">
-        <span aria-hidden className="hero-cta-arrow h-[1.1em] w-[1.1em] bg-current" />
-        <span className="hero-cta-label">View on GitHub</span>
+        <span className="hero-cta-label">View Pitch</span>
       </span>
     </Link>
   );

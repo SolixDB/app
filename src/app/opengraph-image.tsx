@@ -10,8 +10,8 @@ export const contentType = "image/png";
 
 const INK = "#030408";
 const BRAND = "#1665ff";
-const HEADLINE = ["The open", "data layer."];
-const TAGLINE = "The open-source Rust data layer for blockchains, now on Stellar.";
+const HEADLINE = ["Your edge", "is time."];
+const TAGLINE = "The open-source Rust data layer for blockchains";
 const CTA = "solixdb.com";
 const BAND = { width: size.width, height: 132 };
 
@@ -46,12 +46,11 @@ async function tintedDither() {
 }
 
 export default async function OpengraphImage() {
-  const [medium, semibold, logo, dither, arrow] = await Promise.all([
+  const [medium, semibold, logo, dither] = await Promise.all([
     loadPoppins(500, HEADLINE.join("") + TAGLINE),
     loadPoppins(600, CTA),
     dataUri("logo.png", "image/png"),
     tintedDither(),
-    dataUri("cta-arrow.svg", "image/svg+xml"),
   ]);
 
   return new ImageResponse(
@@ -101,7 +100,6 @@ export default async function OpengraphImage() {
             letterSpacing: "-0.05em",
           }}
         >
-          <img src={arrow} alt="" width={36} height={36} />
           {CTA}
         </div>
       </div>

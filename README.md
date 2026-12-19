@@ -1,4 +1,4 @@
-# SolixDB Website
+<p align="center"><img src="docs/images/banner.svg" alt="SolixDB Website" width="100%"></p>
 
 Website for [SolixDB](https://solixdb.com), the open-source Rust data layer for blockchains, now on Stellar. Tagline: "Your edge is time."
 

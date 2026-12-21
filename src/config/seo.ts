@@ -48,12 +48,14 @@ Tagline: "Your edge is time."
 - Downloads ledger ranges in parallel and delivers them in ledger order
 - Resumes from a checkpoint after a crash or restart
 - Follows new ledgers live as they close
+- Publishes an open ledger archive from January 2026 on at archive.solixdb.com
 - Written in Rust, licensed MIT OR Apache-2.0
 
 ## In development
 
-- Full event and transaction history served over the standard Stellar RPC methods (getEvents, getTransactions), past the roughly 7-day window a stock RPC node keeps
-- Hosted endpoint with a free tier, usage-based paid plans, and enterprise deployments
+- Lookup API with a free tier: Soroban contract events, transactions and account history from January 2026 on, past the roughly 7-day window a stock RPC node keeps
+- A verify command that checks Soroban events against the Stellar ledger hash chain
+- Pay-per-lookup in USDC over a Soroban payment channel, on testnet first
 
 ## Links
 

@@ -4,7 +4,8 @@ import Link from "next/link";
 import { PitchControls } from "@/components/PitchControls";
 import { site } from "@/config/site";
 
-const description = "The SolixDB pitch: full Stellar history over standard RPC, built in the open.";
+const description =
+  "The SolixDB pitch: Stellar history you can look up and check, built in the open.";
 
 export const metadata: Metadata = {
   title: `Pitch | ${site.name}`,
@@ -44,9 +45,12 @@ const problems = [
 ];
 
 const steps = [
-  { title: "Point your SDK", body: "Same RPC methods. Change one URL." },
-  { title: "Ask for any range", body: "Every ledger since Soroban launched." },
-  { title: "Keep it open", body: "New ledgers stream in as they close." },
+  { title: "Look it up", body: "Contract events, a transaction or an account's history." },
+  {
+    title: "Check it",
+    body: "One verify command tests Soroban events against Stellar's hash chain.",
+  },
+  { title: "Pay per lookup", body: "Free to start. Heavy users pay in USDC, with no signup." },
 ];
 
 const built = [
@@ -57,7 +61,7 @@ const built = [
 ];
 
 const customers = [
-  { title: "Wallets", body: "Full activity history for every user." },
+  { title: "Wallets", body: "Account history that goes back months, not days." },
   { title: "DeFi and dashboards", body: "Charts that start at launch, not last week." },
   { title: "Exchanges and custodians", body: "Reconciliation and audit trails." },
   { title: "Explorers and analytics", body: "Every event, queryable and live." },
@@ -69,7 +73,7 @@ const comparison = [
   { name: "Data warehouse", history: "Full", api: "SQL", ops: "New stack", open: "No" },
   { name: "Third-party APIs", history: "Full", api: "Vendor-specific", ops: "None", open: "No" },
   { name: "Own indexer", history: "Full", api: "Yours to build", ops: "Heavy", open: "Yours" },
-  { name: "SolixDB", history: "Full", api: "Standard RPC*", ops: "None", open: "Yes" },
+  { name: "SolixDB", history: "Jan 2026 on*", api: "Simple REST*", ops: "None", open: "Yes" },
 ];
 
 const tiers = [
@@ -84,12 +88,12 @@ const tiers = [
 
 const deliverables = [
   {
-    title: "History over RPC",
-    body: "getEvents and getTransactions for every ledger since Soroban launched.",
+    title: "Lookup API",
+    body: "Contract events, transactions and account history, with a free tier.",
   },
-  { title: "Public endpoint", body: "Hosted, with a free tier open to every Stellar developer." },
-  { title: "Live streams", body: "New events pushed the moment a ledger closes." },
-  { title: "Self-host kit", body: "Docs and configs so any RPC provider can run it." },
+  { title: "Verify command", body: "Shows whether any Soroban event is missing from an answer." },
+  { title: "Pay per lookup", body: "A USDC payment channel on Soroban. Testnet first." },
+  { title: "Capped program keys", body: "Let your own program pay, up to a limit you set." },
 ];
 
 const SLIDE_COUNT = 10;
@@ -203,7 +207,7 @@ export default function PitchPage() {
           </p>
         </Slide>
 
-        <Slide eyebrow="What we're building" title="Same RPC. Every ledger.">
+        <Slide eyebrow="What we're building" title="Look it up. Check it yourself.">
           <ol className="mt-12 grid gap-10 sm:grid-cols-3">
             {steps.map((step, i) => (
               <li key={step.title} className="border-t border-white/15 pt-6">
@@ -216,14 +220,14 @@ export default function PitchPage() {
             ))}
           </ol>
           <p className="mt-14 text-xl font-medium tracking-[-0.03em] sm:text-2xl">
-            No new SDK. No warehouse. <span className="text-brand">No indexer to run.</span>
+            No signup. No warehouse. <span className="text-brand">No indexer to run.</span>
           </p>
         </Slide>
 
         <Slide eyebrow="What's built" title="The engine already runs.">
           <p className="mt-6 max-w-2xl text-lg font-medium leading-snug tracking-[-0.03em] text-white/45 sm:text-xl">
             Open-source Rust. Replays every Stellar ledger since Soroban launched in February 2024,
-            then keeps up live. Tested against real pubnet ledgers.
+            then keeps up live. An open archive is also online, from January 2026 on.
           </p>
           <Grid items={built} columns="sm:grid-cols-2 lg:grid-cols-4" />
         </Slide>
@@ -236,7 +240,7 @@ export default function PitchPage() {
           </p>
         </Slide>
 
-        <Slide eyebrow="The landscape" title="Full history. Standard RPC. Open source.">
+        <Slide eyebrow="The landscape" title="Simple lookups. Open files. Open source.">
           <div className="mt-10 grid gap-px overflow-hidden border border-white/10 bg-white/10 sm:hidden">
             {comparison.map((row) => {
               const ours = row.name === site.name;
@@ -297,7 +301,8 @@ export default function PitchPage() {
             </table>
           </div>
           <p className="mt-6 text-sm font-medium text-white/35">
-            * The RPC interface is in development on top of the open-source engine.
+            * The lookup API is in development. The archive starts in January 2026 today, and the
+            backfill to Soroban&apos;s launch in February 2024 is under way.
           </p>
         </Slide>
 
